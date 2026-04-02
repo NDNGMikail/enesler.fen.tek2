@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arslantepe Höyüğü | Anadolu Medeniyetinin Doğduğu Yer</title>
+    <style>
+        :root {
+            --bg-darker: #0a0a0a;
+            --bg-card: #161616;
+            --gold: #d4a373;
+            --gold-dim: #a67c52;
+            --text-gray: #b0b0b0;
+            --text-light: #e0e0e0;
+            --border: #2a2a2a;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            line-height: 1.8;
+            background-color: var(--bg-darker);
+            color: var(--text-gray);
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            background-color: rgba(10, 10, 10, 0.98);
+            border-bottom: 1px solid var(--gold);
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav .logo { color: var(--gold); font-size: 1.5rem; letter-spacing: 3px; font-weight: bold; text-decoration: none; text-transform: uppercase; }
+        nav ul { list-style: none; display: flex; margin: 0; }
+        nav ul li { margin-left: 30px; }
+        nav ul li a { color: var(--text-light); text-decoration: none; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; transition: 0.3s; }
+        nav ul li a:hover { color: var(--gold); }
+
+        header {
+            padding: 120px 10%;
+            text-align: center;
+            background-color: #111;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        header h1 { font-size: 3.5rem; color: var(--gold); text-transform: uppercase; letter-spacing: 5px; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; color: var(--text-light); font-style: italic; opacity: 0.8; }
+
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+
+        .content-section {
+            background: var(--bg-card);
+            padding: 60px;
+            margin-bottom: 60px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+        }
+
+        h2 { color: var(--gold); border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-top: 0; font-size: 2.2rem; }
+
+        .section-img {
+            width: calc(100% + 120px);
+            margin-left: -60px;
+            height: auto;
+            max-height: 800px;
+            object-fit: cover;
+            margin-bottom: 40px;
+            border-top: 1px solid var(--gold-dim);
+            border-bottom: 1px solid var(--gold-dim);
+            display: block;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+        }
+
+        @media (max-width: 768px) {
+            .section-img { width: 100%; margin-left: 0; }
+            .content-section { padding: 30px; }
+            header h1 { font-size: 2.5rem; }
+        }
+
+        .scientific-detail {
+            background: #1a1a10;
+            padding: 25px;
+            border-left: 5px solid var(--gold);
+            margin: 35px 0;
+            color: var(--text-light);
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        #kaynakca-bolumu { background: #0a0a0a; padding: 100px 0; border-top: 2px solid var(--gold); }
+        .bibliography-title { text-align: center; color: var(--gold); margin-bottom: 60px; text-transform: uppercase; font-size: 2.5rem; letter-spacing: 2px; }
+        .ref-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .ref-list h3 { color: var(--gold); font-size: 1.3rem; border-bottom: 1px solid var(--border); margin-bottom: 25px; padding-bottom: 10px; }
+        .ref-item { margin-bottom: 20px; font-size: 1rem; line-height: 1.6; color: var(--text-gray); }
+        .ref-item a { color: var(--gold-dim); text-decoration: none; transition: 0.2s; }
+        .ref-item a:hover { color: #fff; text-decoration: underline; }
+
+        footer { background: #000; color: #444; text-align: center; padding: 50px; font-size: 0.9rem; border-top: 1px solid #1a1a1a; }
+        .designer-credit { font-size: 0.8rem; opacity: 1; margin-top: 10px; display: block; color: #fff; font-weight: bold; text-shadow: 0 0 5px #fff; }
+
+        /* Yazı büyütme */
+        p { font-size: 1.2rem; }
+        .scientific-detail { font-size: 1.2rem; }
+        .ref-item { font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Arslantepe<span></span></a>
+        <ul>
+            <li><a href="#tanitim">Genel Bakış</a></li>
+            <li><a href="#saray">Saray ve Devlet</a></li>
+            <li><a href="#buluntular">Kılıçlar ve Mühürler</a></li>
+            <li><a href="#unesco">UNESCO Mirası</a></li>
+            <li><a href="#kaynakca-bolumu">Kaynakça</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Arslantepe Höyüğü</h1>
+        <p>Anadolu Medeniyetinin Doğduğu Yer</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="tanitim" class="content-section">
+            <h2>Höyüğün Tarihsel Derinliği</h2>
+            <img class="section-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrBYFFjjb7XkpZPpFfmImqTXHlqfkDNysL8Q&s">
+            <p>Malatya’nın Battalgazi ilçesinde, bereketli Fırat Havzası'nın kalbinde yer alan Arslantepe Höyüğü, insanlık tarihinin sadece bir yerleşim yeri değil, aynı zamanda modern devlet yapısının ve bürokrasinin temellerinin atıldığı bir merkezdir. Yaklaşık 30 metre yüksekliğindeki bu görkemli höyük, M.Ö. 5000 yılından Bizans dönemine kadar kesintisiz bir yerleşim zincirine ev sahipliği yaparak Anadolu’nun en zengin arkeolojik katmanlarından birini sunmaktadır.</p>
+        </section>
+
+        <section id="saray" class="content-section">
+            <h2>Dünyanın İlk Saray Kompleksi</h2>
+            <img class="section-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkXbEuD0UYI38X2_pXmsn_fOhttFZBZY2_3A&s">
+            <p>Arslantepe’yi dünya arkeolojisinde eşsiz kılan temel özellik, Geç Kalkolitik dönemde (M.Ö. 3300-3000) inşa edilen dünyanın bilinen en eski kerpiç saray kompleksine sahip olmasıdır. Bu saray; sadece bir konut değil, aynı zamanda idari bir merkez, depo alanları ve tapınakları içeren devasa bir yapıdır.</p>
+            <div class="scientific-detail">
+                Kazılarda bulunan binlerce mühür baskısı, burada binlerce yıl önce merkezi bir otoritenin kurulduğunu, mal değişiminin kayıt altına alındığını ve dolayısıyla ilk bürokrasinin burada filizlendiğini kanıtlamaktadır.
+            </div>
+        </section>
+
+        <section id="buluntular" class="content-section">
+            <h2>Arkeolojinin Sessiz Şahitleri</h2>
+            <img class="section-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkXbEuD0UYI38X2_pXmsn_fOhttFZBZY2_3A&s">
+            <p>Arslantepe, teknoloji tarihine de yön vermiştir. Saray yapısı içerisinde bulunan arsenikli bakır kılıçlar, dünyanın bilinen en eski kılıçları olarak literatüre geçmiştir. Bu buluntu, toplumdaki sınıfsal ayrışmanın ve askeri elit tabakanın oluşumunun somut bir göstergesidir.</p>
+            <p>Ayrıca saray duvarlarındaki kırmızı kök boyalı geometrik desenler ve figüratif çizimler, o dönemin sanatsal estetiğini günümüze taşımaktadır.</p>
+        </section>
+
+        <section id="unesco" class="content-section">
+            <h2>Hititlerden UNESCO Dünya Mirası’na</h2>
+            <img class="section-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxJxcH0TCCNED6mUqLh4aUnuRBv2FgS6BudQ&s">
+            <p>M.Ö. 2000’li yıllarda Hitit İmparatorluğu’nun önemli bir şehri haline gelen bölge, "Melid" adıyla anılmaya başlanmış ve bu isim günümüzdeki Malatya isminin kökenini oluşturmuştur. Giriş kapısında bulunan devasa aslan heykelleri, bölgeye bugünkü ismi olan "Arslantepe"yi vermiştir.</p>
+            <p>Tarihsel ve kültürel önemi 2021 yılında tescillenen Arslantepe, UNESCO Dünya Miras Listesi’ne girerek tüm insanlığın ortak mirası olarak kabul edilmiştir.</p>
+        </section>
+
+    </div>
+
+    <div id="kaynakca-bolumu">
+        <div class="container">
+            <h2 class="bibliography-title">Kaynakça</h2>
+            <div class="ref-grid">
+                <div class="ref-list">
+                    <h3>Uluslararası Kaynaklar</h3>
+                    <div class="ref-item"><a href="https://whc.unesco.org/en/list/1622" target="_blank">• UNESCO World Heritage Centre. (2021). Arslantepe Mound.</a></div>
+                    <div class="ref-item"><a>• Sapienza Università di Roma - Missione Archeologica Italiana Kazı Raporları.</a></div>
+                </div>
+                <div class="ref-list">
+                    <h3>Ulusal Kaynaklar</h3>
+                    <div class="ref-item"><a>• Frangipane, M. (2011). Arslantepe: Dünyanın İlk Sarayı ve Devletin Doğuşu.</a></div>
+                    <div class="ref-item"><a href="https://www.kulturportali.gov.tr" target="_blank">• T.C. Küur ve Turizm Bakanlığı Kültür Portalı.</a></div>
+                    <div class="ref-item"><a>• Malatya Valiliği Kültür ve Turizm Envanteri.</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Arslantepe Dijital Arşiv Projesi &copy; 2026</p>
+        <span class="designer-credit">BY ENESLER WEB DESİGNER</span>
+    </footer>
+
+</body>
+</html>
